@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B7C9B8,50:A8BDB5,100:B8B5CE&height=210&section=header&text=Sathwik%20Perla&fontSize=48&fontColor=344D40&fontAlignY=38&desc=AI%20Engineering%20%7C%20Forward%20Deployment%20Engineering&descSize=16&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C4A484,50:E6D3B5,100:D4B896&height=210&section=header&text=Sathwik%20Perla&fontSize=48&fontColor=493626&fontAlignY=38&desc=AI%20Engineering%20%7C%20Forward%20Deployment%20Engineering&descSize=16&descAlignY=58"/>
 
 **Building intelligent products that solve real problems.**
 
@@ -9,22 +9,23 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C6D7E4?style=for-the-badge&logo=linkedin&logoColor=405A70)](https://www.linkedin.com/in/sathwik-perla-786b28315/)
-[![X](https://img.shields.io/badge/X-D5D2DF?style=for-the-badge&logo=x&logoColor=454052)](https://x.com/SathwikPerla65)
-[![Email](https://img.shields.io/badge/Email-D4DFCE?style=for-the-badge&logo=gmail&logoColor=465E40)](mailto:perlasathwik65@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E6D3B5?style=for-the-badge&logo=linkedin&logoColor=493626)](https://www.linkedin.com/in/sathwik-perla-786b28315/)
+[![X](https://img.shields.io/badge/X-C4A484?style=for-the-badge&logo=x&logoColor=493626)](https://x.com/SathwikPerla65)
+[![Email](https://img.shields.io/badge/Email-E6D3B5?style=for-the-badge&logo=gmail&logoColor=493626)](mailto:perlasathwik65@gmail.com)
 
 </div>
 
-## 01 / A little about me
+## About Me
 
-I'm an engineering student interested in building AI products, deploying intelligent systems, and solving problems that matter to real users.
+I enjoy building AI-powered products that solve real-world problems, taking ideas from experimentation to deployment, and improving them through real user feedback.
 
 My interests lie at the intersection of **AI Engineering, Forward Deployment Engineering, and Product Development.**
 
-> Progressive overload — in fitness, engineering, and life.
+> **Progressive overload** — in fitness, engineering, and life.
+>
 > Small improvements. Consistent effort. Compounding results.
 
-## 02 / Things I've built
+## Featured Projects
 
 <table>
 <tr>
@@ -32,9 +33,9 @@ My interests lie at the intersection of **AI Engineering, Forward Deployment Eng
 
 ### ScrollStamp
 
-![Status](https://img.shields.io/badge/Published-D4DFCE?style=flat-square&labelColor=C2D2BA&color=D4DFCE)
+![Published](https://img.shields.io/badge/Published-E6D3B5?style=flat-square)
 
-A browser extension that helps users bookmark and instantly revisit important AI conversations.
+A published browser extension that helps users bookmark and instantly revisit important AI conversations.
 
 **Productivity · Browser Extension**
 
@@ -45,7 +46,7 @@ A browser extension that helps users bookmark and instantly revisit important AI
 
 ### LexGuard
 
-![Domain](https://img.shields.io/badge/Applied_AI-D5D2DF?style=flat-square)
+![Applied AI](https://img.shields.io/badge/Applied_AI-C4A484?style=flat-square)
 
 Multi-agent contract intelligence for clause extraction, risk assessment, and negotiation assistance.
 
@@ -56,7 +57,7 @@ Multi-agent contract intelligence for clause extraction, risk assessment, and ne
 
 ### Power Predict AI
 
-![Domain](https://img.shields.io/badge/Machine_Learning-C6D7E4?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-E6D3B5?style=flat-square)
 
 Predictive modelling and machine learning exploration of electric vehicle battery performance.
 
@@ -66,89 +67,62 @@ Predictive modelling and machine learning exploration of electric vehicle batter
 </tr>
 </table>
 
-## 03 / My engineering toolkit
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark&perline=6"/>
-
-<br/>
-
-**AI & Machine Learning**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark"/>
-
-![NumPy](https://img.shields.io/badge/NumPy-C6D7E4?style=flat-square&logo=numpy&logoColor=405A70)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-E5D9B8?style=flat-square&logo=huggingface&logoColor=796940)
-![LangGraph](https://img.shields.io/badge/LangGraph-C2D2BA?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-C2D2BA?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-D5D2DF?style=flat-square)
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-D5D2DF?style=flat-square)
-![CV](https://img.shields.io/badge/Computer_Vision-C6D7E4?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind&theme=dark"/>
-
-![React Native](https://img.shields.io/badge/React_Native-C6D7E4?style=flat-square&logo=react&logoColor=405A70)
-
-<br/>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring&theme=dark"/>
-
-<br/>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark"/>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-**Cloud, Deployment & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,gcp,vercel,git,githubactions,postman&theme=dark"/>
-
-</td>
-</tr>
-</table>
-
-## 04 / Contribution Arcade
+## Engineering Toolkit
 
 <div align="center">
 
-`Every contribution is another step forward.`
+### Programming Languages
 
-<br/>
+<img height="48" src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph.svg" width="100%">
-</picture>
+### Artificial Intelligence & Machine Learning
 
-<sub>Eat. Code. Repeat.</sub>
+<img height="48" src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/numpy/D4B896" alt="NumPy" title="NumPy" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/huggingface/D4B896" alt="Hugging Face" title="Hugging Face" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/langchain/D4B896" alt="LangChain" title="LangChain" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/langgraph/D4B896" alt="LangGraph" title="LangGraph" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/opencv/D4B896" alt="Computer Vision" title="Computer Vision" />
+
+### Frontend Frameworks
+
+<img height="48" src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind&theme=dark" />
+
+### Backend Frameworks
+
+<img height="48" src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring&theme=dark" />
+
+### Databases
+
+<img height="48" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark" />
+
+### Cloud, DevOps & Developer Tools
+
+<img height="48" src="https://skillicons.dev/icons?i=docker,gcp,vercel,git,githubactions,postman&theme=dark" />
 
 </div>
 
-## 05 / Progress in numbers
+## Contribution Arcade
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=sathwikperla&show_icons=true&hide_border=true&bg_color=E3EAE1&title_color=405E49&text_color=52665B&icon_color=71937B&hide_rank=true"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=sathwikperla&hide_border=true&background=E3EAE1&ring=71937B&fire=71937B&currStreakLabel=405E49&sideLabels=52665B&dates=65786B&currStreakNum=405E49&sideNums=405E49"/>
+**Eat. Code. Workout. Repeat.**
+
+<sub>Every contribution is another rep.</sub>
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="60%" src="https://github-readme-stats.shion.dev/api?username=SathwikPerla&show_icons=true&hide_border=true&bg_color=E6D3B5&title_color=493626&text_color=634D39&icon_color=967552&hide_rank=true"/>
 
 </div>
 
@@ -160,6 +134,6 @@ Predictive modelling and machine learning exploration of electric vehicle batter
 
 *The goal isn't perfection. It's progressive overload.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B7C9B8,50:A8BDB5,100:B8B5CE&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D4B896,50:E6D3B5,100:C4A484&height=90&section=footer"/>
 
 </div>
