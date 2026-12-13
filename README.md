@@ -1,30 +1,165 @@
-# 👋 Hi, I'm Sathwik Perla
 
-🚀 Aspiring **AI Engineer** & **Forward Deployment Engineer (FDE)**
+<div align="center">
 
-I enjoy building AI products that solve real problems and improve from real user feedback.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B7C9B8,50:A8BDB5,100:B8B5CE&height=210&section=header&text=Sathwik%20Perla&fontSize=48&fontColor=344D40&fontAlignY=38&desc=AI%20Engineering%20%7C%20Forward%20Deployment%20Engineering&descSize=16&descAlignY=58"/>
 
-Recently, I launched **ScrollStamp** on the Chrome Web Store—an AI productivity extension that helps users bookmark and instantly revisit important AI conversations without endless scrolling.
+**Building intelligent products that solve real problems.**
 
-### 💡 What I'm interested in
-- 🤖 AI Engineering
-- 🚀 Forward Deployment Engineering (FDE)
-- 🛠️ Building AI products from idea → deployment
-- 📈 Shipping fast and learning from user feedback
+`Think` → `Build` → `Ship` → `Iterate`
 
----
+<br/>
 
-## 🌐 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C6D7E4?style=for-the-badge&logo=linkedin&logoColor=405A70)](https://www.linkedin.com/in/sathwik-perla-786b28315/)
+[![X](https://img.shields.io/badge/X-D5D2DF?style=for-the-badge&logo=x&logoColor=454052)](https://x.com/SathwikPerla65)
+[![Email](https://img.shields.io/badge/Email-D4DFCE?style=for-the-badge&logo=gmail&logoColor=465E40)](mailto:perlasathwik65@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/YOUR_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:perlasathwik65@gmail.com)
+</div>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sathwikperla&theme=algolia&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=sathwikperla&theme=algolia&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sathwikperla&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 01 / A little about me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm an engineering student interested in building AI products, deploying intelligent systems, and solving problems that matter to real users.
+
+My interests lie at the intersection of **AI Engineering, Forward Deployment Engineering, and Product Development.**
+
+> Progressive overload — in fitness, engineering, and life.
+> Small improvements. Consistent effort. Compounding results.
+
+## 02 / Things I've built
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ScrollStamp
+
+![Status](https://img.shields.io/badge/Published-D4DFCE?style=flat-square&labelColor=C2D2BA&color=D4DFCE)
+
+A browser extension that helps users bookmark and instantly revisit important AI conversations.
+
+**Productivity · Browser Extension**
+
+[Explore product ↗](https://scrollstamp.netlify.app/)
+
+</td>
+<td width="33%" valign="top">
+
+### LexGuard
+
+![Domain](https://img.shields.io/badge/Applied_AI-D5D2DF?style=flat-square)
+
+Multi-agent contract intelligence for clause extraction, risk assessment, and negotiation assistance.
+
+**LangGraph · FastAPI · LLMs**
+
+</td>
+<td width="33%" valign="top">
+
+### Power Predict AI
+
+![Domain](https://img.shields.io/badge/Machine_Learning-C6D7E4?style=flat-square)
+
+Predictive modelling and machine learning exploration of electric vehicle battery performance.
+
+**Python · ML · Data Analysis**
+
+</td>
+</tr>
+</table>
+
+## 03 / My engineering toolkit
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark&perline=6"/>
+
+<br/>
+
+**AI & Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark"/>
+
+![NumPy](https://img.shields.io/badge/NumPy-C6D7E4?style=flat-square&logo=numpy&logoColor=405A70)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-E5D9B8?style=flat-square&logo=huggingface&logoColor=796940)
+![LangGraph](https://img.shields.io/badge/LangGraph-C2D2BA?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-C2D2BA?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-D5D2DF?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-D5D2DF?style=flat-square)
+![CV](https://img.shields.io/badge/Computer_Vision-C6D7E4?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind&theme=dark"/>
+
+![React Native](https://img.shields.io/badge/React_Native-C6D7E4?style=flat-square&logo=react&logoColor=405A70)
+
+<br/>
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring&theme=dark"/>
+
+<br/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+**Cloud, Deployment & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,gcp,vercel,git,githubactions,postman&theme=dark"/>
+
+</td>
+</tr>
+</table>
+
+## 04 / Contribution Arcade
+
+<div align="center">
+
+`Every contribution is another step forward.`
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/sathwikperla/sathwikperla/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+<sub>Eat. Code. Repeat.</sub>
+
+</div>
+
+## 05 / Progress in numbers
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=sathwikperla&show_icons=true&hide_border=true&bg_color=E3EAE1&title_color=405E49&text_color=52665B&icon_color=71937B&hide_rank=true"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=sathwikperla&hide_border=true&background=E3EAE1&ring=71937B&fire=71937B&currStreakLabel=405E49&sideLabels=52665B&dates=65786B&currStreakNum=405E49&sideNums=405E49"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Always a work in progress.
+
+*The goal isn't perfection. It's progressive overload.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B7C9B8,50:A8BDB5,100:B8B5CE&height=100&section=footer"/>
+
+</div>
