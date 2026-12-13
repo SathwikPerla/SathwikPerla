@@ -78,11 +78,11 @@ Predictive modelling and machine learning exploration of electric vehicle batter
 ### Artificial Intelligence & Machine Learning
 
 <img height="48" src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
-<img height="48" width="48" src="https://cdn.simpleicons.org/numpy/D4B896" alt="NumPy" title="NumPy" />
-<img height="48" width="48" src="https://cdn.simpleicons.org/huggingface/D4B896" alt="Hugging Face" title="Hugging Face" />
-<img height="48" width="48" src="https://cdn.simpleicons.org/langchain/D4B896" alt="LangChain" title="LangChain" />
-<img height="48" width="48" src="https://cdn.simpleicons.org/langgraph/D4B896" alt="LangGraph" title="LangGraph" />
-<img height="48" width="48" src="https://cdn.simpleicons.org/opencv/D4B896" alt="Computer Vision" title="Computer Vision" />
+<img height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="Hugging Face" title="Hugging Face" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/langchain/1C9C90" alt="LangChain" title="LangChain" />
+<img height="48" width="48" src="https://cdn.simpleicons.org/langgraph/6DB8A8" alt="LangGraph" title="LangGraph" />
+<img height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" alt="Computer Vision" title="Computer Vision" />
 
 ### Frontend Frameworks
 
@@ -102,37 +102,33 @@ Predictive modelling and machine learning exploration of electric vehicle batter
 
 </div>
 
-## Contribution Arcade
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-**Eat. Code. Workout. Repeat.**
-
-<sub>Every contribution is another rep.</sub>
-
-</div>
-
 ## GitHub Activity
 
 <div align="center">
 
-<img width="60%" src="https://github-readme-stats.shion.dev/api?username=SathwikPerla&show_icons=true&hide_border=true&bg_color=E6D3B5&title_color=493626&text_color=634D39&icon_color=967552&hide_rank=true"/>
+### Development Statistics
 
-</div>
+<img width="75%" src="https://github-readme-stats.shion.dev/api?username=SathwikPerla&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&show=prs_merged&hide_rank=true&bg_color=E6D3B5&title_color=493626&text_color=634D39&icon_color=967552&line_height=32" alt="GitHub Statistics"/>
 
-<br/>
+<br/><br/>
 
-<div align="center">
+### Contribution Arcade
 
-### Always a work in progress.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/SathwikPerla/SathwikPerla/output/pacman-contribution-graph.svg" width="100%">
+</picture>
 
-*The goal isn't perfection. It's progressive overload.*
+<br/><br/>
+
+### Contribution Consistency
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=SathwikPerla&hide_border=true&background=E6D3B5&ring=967552&fire=967552&currStreakNum=493626&sideNums=493626&currStreakLabel=634D39&sideLabels=634D39&dates=967552" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+**Eat. Code. Workout. Repeat.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D4B896,50:E6D3B5,100:C4A484&height=90&section=footer"/>
 
